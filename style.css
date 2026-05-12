@@ -1,0 +1,281 @@
+/* style.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#000;
+  color:white;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+/* Navbar */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:rgba(0,0,0,0.8);
+  position:fixed;
+  width:100%;
+  z-index:1000;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:700;
+  color:#00ff88;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+  flex-wrap:wrap;
+}
+
+.nav-links li{
+  margin:0 12px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#00ff88;
+}
+
+.join-btn{
+  padding:12px 24px;
+  border:none;
+  background:#00ff88;
+  color:black;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* Hero */
+
+.hero{
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1400') center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+
+.overlay{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+  position:relative;
+  z-index:1;
+  text-align:center;
+}
+
+.hero-content h1{
+  font-size:70px;
+}
+
+.hero-content p{
+  margin:20px 0;
+  font-size:22px;
+}
+
+.hero-content button{
+  padding:15px 35px;
+  border:none;
+  background:#00ff88;
+  color:black;
+  border-radius:6px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+/* Counter */
+
+.counter-section{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  padding:80px 20px;
+  background:#111;
+  flex-wrap:wrap;
+}
+
+.counter-box{
+  text-align:center;
+}
+
+.counter-box h1{
+  font-size:55px;
+  color:#00ff88;
+}
+
+/* Sections */
+
+.section-title{
+  text-align:center;
+  font-size:45px;
+  margin-bottom:50px;
+  color:#00ff88;
+}
+
+.programs,
+.plans,
+.trainers,
+.gallery,
+.bmi-section,
+.testimonials{
+  padding:100px 40px;
+}
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+/* Cards */
+
+.card,
+.plan-card,
+.trainer-card,
+.testimonial-card{
+  width:320px;
+  background:#111;
+  padding:30px;
+  border-radius:12px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover,
+.plan-card:hover,
+.trainer-card:hover,
+.testimonial-card:hover{
+  transform:translateY(-10px);
+}
+
+.plan-card h1{
+  color:#00ff88;
+  margin:20px 0;
+}
+
+.plan-card button{
+  padding:12px 25px;
+  border:none;
+  background:#00ff88;
+  color:black;
+  border-radius:6px;
+  cursor:pointer;
+  margin-top:20px;
+}
+
+.premium{
+  border:2px solid #00ff88;
+}
+
+/* Trainers */
+
+.trainer-card img{
+  width:100%;
+  border-radius:12px;
+  margin-bottom:15px;
+}
+
+/* Gallery */
+
+.gallery-images{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.gallery-images img{
+  width:350px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.gallery-images img:hover{
+  transform:scale(1.05);
+}
+
+/* BMI */
+
+.bmi-box{
+  max-width:500px;
+  margin:auto;
+  text-align:center;
+}
+
+.bmi-box input{
+  width:100%;
+  padding:15px;
+  margin:10px 0;
+  border:none;
+  border-radius:6px;
+}
+
+.bmi-box button{
+  padding:15px 30px;
+  border:none;
+  background:#00ff88;
+  color:black;
+  border-radius:6px;
+  cursor:pointer;
+  margin-top:15px;
+}
+
+#result{
+  margin-top:20px;
+  color:#00ff88;
+}
+
+/* Testimonials */
+
+.testimonial-card p{
+  font-style:italic;
+}
+
+/* Footer */
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#111;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+  .navbar{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .hero-content h1{
+    font-size:45px;
+  }
+
+}

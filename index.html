@@ -1,0 +1,287 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivay Fitness</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                💪 Shivay Fitness
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#">Home</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#plans">Plans</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#bmi">BMI</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+
+            </ul>
+
+            <button class="join-btn" onclick="joinGym()">
+                Join Now
+            </button>
+            <a href="login.html">login</a>
+        </nav>
+
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>Transform Your Body</h1>
+
+            <p>
+                Train Hard • Stay Fit • Become Stronger
+            </p>
+
+            <button onclick="showMessage()">
+                Start Today
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Counter -->
+
+    <section class="counter-section">
+
+        <div class="counter-box">
+            <h1 id="members">0</h1>
+            <p>Members</p>
+        </div>
+
+        <div class="counter-box">
+            <h1 id="trainersCount">0</h1>
+            <p>Expert Trainers</p>
+        </div>
+
+        <div class="counter-box">
+            <h1 id="awards">0</h1>
+            <p>Awards</p>
+        </div>
+
+    </section>
+
+    <!-- Programs -->
+
+    <section class="programs" id="programs">
+
+        <h1 class="section-title">
+            Our Programs
+        </h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>🏋 Weight Training</h2>
+                <p>Build muscles with expert trainers.</p>
+            </div>
+
+            <div class="card">
+                <h2>🔥 Fat Loss</h2>
+                <p>Burn calories with cardio workouts.</p>
+            </div>
+
+            <div class="card">
+                <h2>🥗 Nutrition</h2>
+                <p>Healthy diet plans for fitness goals.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Membership Plans -->
+
+    <section class="plans" id="plans">
+
+        <h1 class="section-title">
+            Membership Plans
+        </h1>
+
+        <div class="cards">
+
+            <div class="plan-card">
+
+                <h2>Basic</h2>
+
+                <h1>₹999</h1>
+
+                <p>1 Month Access</p>
+
+                <button>Choose Plan</button>
+
+            </div>
+
+            <div class="plan-card premium">
+
+                <h2>Premium</h2>
+
+                <h1>₹1999</h1>
+
+                <p>3 Months Access</p>
+
+                <button>Choose Plan</button>
+
+            </div>
+
+            <div class="plan-card">
+
+                <h2>Pro</h2>
+
+                <h1>₹2999</h1>
+
+                <p>6 Months Access</p>
+
+                <button>Choose Plan</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Trainers -->
+
+    <section class="trainers" id="trainers">
+
+        <h1 class="section-title">
+            Expert Trainers
+        </h1>
+
+        <div class="cards">
+
+            <div class="trainer-card">
+                <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=800" alt="">
+                <h2>Mohit Sharma</h2>
+                <p>5 Years Experience</p>
+            </div>
+
+            <div class="trainer-card">
+                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=800" alt="">
+                <h2>Aman Sharma</h2>
+                <p>Certified Fitness Coach</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Gallery -->
+
+    <section class="gallery" id="gallery">
+
+        <h1 class="section-title">
+            Gym Gallery
+        </h1>
+
+        <div class="gallery-images">
+
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000" alt="">
+
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1000" alt="">
+
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1000" alt="">
+
+        </div>
+
+    </section>
+
+    <!-- BMI -->
+
+    <section class="bmi-section" id="bmi">
+
+        <h1 class="section-title">
+            BMI Calculator
+        </h1>
+
+        <div class="bmi-box">
+
+            <input type="number" id="weight" placeholder="Enter Weight (KG)">
+
+            <input type="number" id="height" placeholder="Enter Height (CM)">
+
+            <button onclick="calculateBMI()">
+                Calculate BMI
+            </button>
+
+            <h2 id="result"></h2>
+
+        </div>
+
+    </section>
+
+    <!-- Testimonials -->
+
+    <section class="testimonials" id="testimonials">
+
+        <h1 class="section-title">
+            What Our Members Say
+        </h1>
+
+        <div class="cards">
+
+            <div class="testimonial-card">
+                <p>
+                    "Best gym in Noida. Trainers are amazing!"
+                </p>
+
+                <h3>- neetu</h3>
+            </div>
+
+            <div class="testimonial-card">
+                <p>
+                    "Very professional environment and great workouts."
+                </p>
+
+                <h3>-Gullo</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Shivay Fitness | All Rights Reserved
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

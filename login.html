@@ -1,0 +1,104 @@
+<!-- login.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Signup</title>
+
+    <link rel="stylesheet" href="auth.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Login Form -->
+
+        <div class="form-box">
+            
+
+            <h1>Login</h1>
+
+            <form id="loginForm">
+
+                <input type="email" id="loginEmail" placeholder="Enter Email">
+
+                <div class="password-box">
+
+                    <input type="password" id="loginPassword" placeholder="Enter Password">
+
+                    <span onclick="togglePassword('loginPassword')">
+                                                                👁
+                    </span>
+
+                </div>
+
+                <div class="remember">
+
+                    <input type="checkbox" id="remember">
+
+                    <label for="remember">
+                        Remember Me
+                    </label>
+
+                </div>
+
+                <button type="submit">
+                    Login
+                </button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+        </div>
+
+        <!-- Signup Form -->
+
+        <div class="form-box">
+
+            <h1>Signup</h1>
+
+
+            <form id="signupForm">
+
+                <input type="text" id="signupName" placeholder="Enter Name">
+
+                <input type="email" id="signupEmail" placeholder="Enter Email">
+
+                <div class="password-box">
+
+                    <input type="password" id="signupPassword" placeholder="Create Password">
+
+                    <span onclick="togglePassword('signupPassword')">
+                        👁
+                    </span>
+
+                </div>
+
+                <button type="submit">
+                    Signup
+                </button>
+
+                <p id="signupMessage"></p>
+
+            </form>
+
+        </div>
+
++
+ss    </div>
+
+    <script src="auth.js"></script>
+
+</body>
+
+</html>
